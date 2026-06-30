@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>For Anu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Great+Vibes&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="sky"></canvas>
+<div class="veil"></div>
+
+<!-- INTRO -->
+<div id="intro">
+  <div class="intro-inner">
+    <div class="intro-pre" id="typed"></div>
+    <div class="intro-name" id="introName">Anu</div>
+    <div class="intro-sub">Seven years. Seven chapters. One each day.</div>
+    <div class="begin">
+      <button onclick="beginStory()">Open our story ❤</button>
+      <span class="hint">a little something I made for you</span>
+    </div>
+  </div>
+</div>
+
+<!-- JOURNEY -->
+<div id="journey">
+  <div class="j-head">
+    <h1 id="jTitle">For Anu</h1>
+    <p id="jSub">Seven years. Seven chapters. One each day.</p>
+  </div>
+  <div class="j-clock" id="jClock">checking the date…</div>
+  <div class="timeline" id="timeline"></div>
+</div>
+
+<!-- PASSWORD MODAL -->
+<div id="pwModal">
+  <div class="pw-card">
+    <div class="key">🔑</div>
+    <h3 id="pwTitle">Chapter</h3>
+    <p>Enter today's password from your book.</p>
+    <input id="pwInput" type="password" placeholder="password" autocomplete="off" />
+    <button onclick="submitPw()">Open this chapter</button>
+    <div class="err" id="pwErr"></div>
+    <button class="cancel" onclick="closePw()">cancel</button>
+  </div>
+</div>
+
+<!-- READER -->
+<div id="reader">
+  <div class="reader-bg" id="readerBg"></div>
+  <div class="petals" id="petals"></div>
+  <button class="close" onclick="closeReader()">✕</button>
+  <div class="reader-inner">
+    <h2 id="rTitle"></h2>
+    <div class="ribbon" id="rRibbon"></div>
+    <div class="story" id="story"></div>
+    <div class="nav">
+      <button id="prevBtn" onclick="step(-1)">← Previous</button>
+      <button id="nextBtn" onclick="step(1)">Next →</button>
+    </div>
+  </div>
+</div>
+
+<!-- FINALE -->
+<canvas id="confetti"></canvas>
+<div class="bday" id="bday">
+  <div class="big">Happy Birthday, Anu</div>
+  <div class="small">In every chapter of my life, my favorite part has always been you. ❤</div>
+</div>
+
+<!-- optional music: drop a file named music.mp3 in this folder -->
+<audio id="bgm" src="music.mp3" loop></audio>
+<button id="music" onclick="toggleMusic()" title="music">🔇</button>
+
+<script>window.MODE='live';</script>
+<script src="chapters.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
